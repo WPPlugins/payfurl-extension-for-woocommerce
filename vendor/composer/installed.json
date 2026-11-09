@@ -2,46 +2,57 @@
     "packages": [
         {
             "name": "payfurl/phpsdk",
-            "version": "v2.1.2",
-            "version_normalized": "2.1.2.0",
+            "version": "v3.0.0",
+            "version_normalized": "3.0.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/payfurl/phpsdk.git",
-                "reference": "9e0052ac1b2a56a2ab2678c836bcf9bee74b1844"
+                "reference": "ebe0c829daa3b045b9597a9369af2619a0f5b582"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/payfurl/phpsdk/zipball/9e0052ac1b2a56a2ab2678c836bcf9bee74b1844",
-                "reference": "9e0052ac1b2a56a2ab2678c836bcf9bee74b1844",
+                "url": "https://api.github.com/repos/payfurl/phpsdk/zipball/ebe0c829daa3b045b9597a9369af2619a0f5b582",
+                "reference": "ebe0c829daa3b045b9597a9369af2619a0f5b582",
                 "shasum": ""
             },
             "require": {
                 "ext-curl": "*",
-                "php": ">=7.4"
+                "ext-json": "*",
+                "php": "^8.2"
             },
             "require-dev": {
-                "phpunit/phpunit": "^9.5"
+                "friendsofphp/php-cs-fixer": "^3.64",
+                "phpstan/phpstan": "^2.1",
+                "phpunit/phpunit": "^11.5"
             },
-            "time": "2024-07-23T07:54:22+00:00",
+            "time": "2026-11-09T06:07:18+00:00",
             "type": "library",
             "installation-source": "dist",
             "autoload": {
                 "psr-4": {
-                    "payFURL\\Sdk\\": "src"
+                    "payFURL\\Sdk\\": "src/"
                 }
             },
             "notification-url": "https://packagist.org/downloads/",
             "license": [
                 "MIT"
             ],
-            "description": "php SDK to provide a friendly interface to the payFURL API",
+            "description": "The payFURL API for PHP: charges, customers, payment methods, subscriptions and the rest of the public REST API",
+            "homepage": "https://github.com/payfurl/phpsdk",
+            "keywords": [
+                "payfurl",
+                "payment orchestration",
+                "payments",
+                "sdk"
+            ],
             "support": {
+                "docs": "https://docs.payfurl.com",
                 "issues": "https://github.com/payfurl/phpsdk/issues",
-                "source": "https://github.com/payfurl/phpsdk/tree/v2.1.2"
+                "source": "https://github.com/payfurl/phpsdk"
             },
             "install-path": "../payfurl/phpsdk"
         }
     ],
-    "dev": true,
+    "dev": false,
     "dev-package-names": []
 }

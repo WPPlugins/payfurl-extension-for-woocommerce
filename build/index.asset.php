@@ -1,1 +1,10 @@
-<?php return array('dependencies' => array('react', 'wc-blocks-registry', 'wc-settings'), 'version' => '2d1c00585413a7ab847d');
+<?php return array(
+	'dependencies' => array(
+		'react-jsx-runtime',
+		'wc-blocks-registry',
+		'wc-settings',
+		'wp-element',
+		'wp-i18n'
+	),
+	'version' => '6aa9292199e49743d7e9'
+);
