@@ -3,7 +3,7 @@
         'name' => 'payfurl/woocommerce',
         'pretty_version' => 'dev-main',
         'version' => 'dev-main',
-        'reference' => '15c59d44f5b078d8b05e47c97ddf27c2801f073d',
+        'reference' => '834980cfd0d2c1c51d27c41d900d243f458bc27c',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -22,7 +22,7 @@
         'payfurl/woocommerce' => array(
             'pretty_version' => 'dev-main',
             'version' => 'dev-main',
-            'reference' => '15c59d44f5b078d8b05e47c97ddf27c2801f073d',
+            'reference' => '834980cfd0d2c1c51d27c41d900d243f458bc27c',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
